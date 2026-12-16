@@ -1,4 +1,4 @@
-# 🏦 Sistema de Gestão Bancária 
+# 🏦 Sistema de Gestão Bancária (`ContaBancaria`)
 
 > Projeto prático desenvolvido em Java para aplicação dos fundamentos de **Programação Orientada a Objetos (POO)**, com foco em encapsulamento, integridade de dados e regras de negócio bancárias.
 
@@ -36,3 +36,46 @@ O sistema simula operações financeiras essenciais via console, garantindo que 
 ```text
 ├── ContaBancaria.java   # Classe principal contendo atributos, construtor, regras de negócio e método main
 └── README.md            # Documentação do projeto
+```
+
+---
+
+## 🚀 Como Executar o Projeto
+
+1. Certifique-se de ter o **Java JDK** instalado em sua máquina.
+2. Baixe o arquivo `ContaBancaria.java` deste repositório.
+3. Abra o terminal na pasta onde o arquivo foi salvo e compile o código:
+   ```bash
+   javac ContaBancaria.java
+   ```
+4. Execute a aplicação:
+   ```bash
+   java ContaBancaria
+   ```
+
+---
+
+## 💻 Exemplo de Saída no Console
+
+Ao executar o método `main` com os cenários de teste configurados (saldo inicial de R$ 10.000,00, depósito de R$ 1.000,00 e saque de R$ 2.000,00), o terminal exibe:
+
+```text
+Depósito realizado: R$ 1000.0
+Saque realizado: R$ 2000.0
+Titular: Ana Beatriz | Conta: 15207418
+Saldo final: R$ 9000.0
+```
+
+---
+
+## 📚 Referências Teóricas
+
+- DEITEL, P. J. *Java: como programar*. 8. ed. São Paulo: Pearson Prentice Hall, 2010.
+- SCHILDT, H. *Programação com Java*. São Paulo: McGraw Hill Education, 2014.
+
+---
+
+## 👩‍💻 Autora
+
+Desenvolvido por **Ana Beatriz Pereira Coletto**  
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Anacoletto)
